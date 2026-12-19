@@ -7,5 +7,3 @@
 - **Nhánh MeoGiatMC:** https://mc.ntmeogiat.com/discord
 - **Group FB:** https://www.facebook.com/groups/nhatremeogiat
 - **Website:** https://ntmeogiat.com/
-
-### Ngoài ra, chúng mình KHÔNG quản lý bất kì box chat tự lập hay nhóm, trang bên ngoài nào khác. Mọi vấn đề tại đó không thuộc thẩm quyền của bên mình.
